@@ -6,7 +6,8 @@
     <description>Resumen diario de noticias y tendencias de IA en inglés y en español.</description>
     <language>es</language>
     <itunes:author>Sintonía</itunes:author>
-    <lastBuildDate>Fri, 11 Dec 2026 11:44:26 +0100</lastBuildDate>
+    <itunes:image href="https://nachorv.github.io/ia-de-paseo/portada.jpg"/>
+    <lastBuildDate>Fri, 11 Dec 2026 11:53:05 +0100</lastBuildDate>
     <item>
       <title>IA de paseo · Viernes 11 de diciembre de 2026 (piloto)</title>
       <guid isPermaLink="false">ia-de-paseo-2026-12-11</guid>
