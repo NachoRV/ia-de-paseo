@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>IA de paseo</title>
+    <link>https://nachorv.github.io/ia-de-paseo/</link>
+    <description>Resumen diario de noticias y tendencias de IA en inglés y en español.</description>
+    <language>es</language>
+    <itunes:author>Sintonía</itunes:author>
+    <lastBuildDate>Fri, 11 Dec 2026 11:44:26 +0100</lastBuildDate>
+    <item>
+      <title>IA de paseo · Viernes 11 de diciembre de 2026 (piloto)</title>
+      <guid isPermaLink="false">ia-de-paseo-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0100</pubDate>
+      <enclosure url="https://nachorv.github.io/ia-de-paseo/2026-12-11/ia-de-paseo-2026-12-11.mp3" length="26539334" type="audio/mpeg"/>
+      <itunes:duration>36:51</itunes:duration>
+      <description><![CDATA[00:00 EN · Welcome
+01:11 EN · Open models catch up in hacking tests
+02:58 EN · Congress looks at open models
+04:39 EN · Claude and the secret codes
+06:12 EN · Nvidia's uncomfortable report
+07:52 EN · DeepSeek thinks about the stock market
+09:21 EN · Who can live inside WhatsApp?
+10:54 EN · How much does a question cost the planet?
+12:36 EN · Developer corner: let the agent work
+14:54 EN · Good news from science
+16:24 EN · In brief, and goodbye
+17:24 ES · Bienvenida
+18:41 ES · Los modelos abiertos alcanzan a los cerrados
+20:39 ES · El Congreso mira a los modelos abiertos
+22:30 ES · Claude y los códigos secretos
+24:14 ES · El incómodo informe de Nvidia
+26:06 ES · DeepSeek piensa en la bolsa
+27:50 ES · ¿Quién puede vivir dentro de WhatsApp?
+29:31 ES · ¿Cuánto le cuesta al planeta una pregunta?
+31:22 ES · Rincón del desarrollador: deja trabajar al agente
+34:02 ES · Buenas noticias de la ciencia
+35:40 ES · En breve, y despedida]]></description>
+    </item>
+  </channel>
+</rss>
